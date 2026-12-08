@@ -9,4 +9,8 @@ BenchmarkDotNet.Artifacts/
 **/TestResults/
 .codex
 
-Agents
+Agents/
+.securedev/
+.securedevgate/
+artifacts/
+BenchmarkDotNet.Artifacts/
