@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="BenchmarkDotNet" Version="0.15.2" />
+    <PackageReference Include="BenchmarkDotNet" />
     <ProjectReference Include="..\..\src\ZeroCircuitBreaker\ZeroCircuitBreaker.csproj" />
   </ItemGroup>
 

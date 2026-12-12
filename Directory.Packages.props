@@ -1,0 +1,14 @@
+<Project>
+  <ItemGroup>
+    <!-- Testing packages -->
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="17.13.0" />
+    <PackageVersion Include="xunit" Version="2.9.3" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="3.0.2" />
+
+    <!-- Benchmarking packages -->
+    <PackageVersion Include="BenchmarkDotNet" Version="0.15.2" />
+
+    <!-- RC validation packages -->
+    <PackageVersion Include="ZeroCircuitBreaker" Version="1.0.0-rc.1" />
+  </ItemGroup>
+</Project>
